@@ -1,0 +1,28 @@
+LAST PROGRAM GIT COMMANDS TO PUSH THE PROGRAM
+---------------------------------------------------------------------------------
+Git init
+Git status
+Git add .
+git commit -m "Backend Development Lab Programs"
+git branch -M main
+--------------------------------------------------------------
+On Github create new Repository: BackendDevelopmentLab
+-----------------------------------------------------------------
+Copy your repository URL
+-----------------------------------------------------------------
+https://github.com/USERNAME/BackendDevelopmentLab.git
+-----------------------------------------------------------------
+now open the same terminal and run:
+git remote add origin https://github.com/USERNAME/BackendDevelopmentLab.git
+-----------------------------------------------------------------
+now verify Run below commands:
+Git status
+-----------------------------------------------------------------
+-----------------------------------------------------------------
+			OUTPUT
+|----------------------------------------------------------------------------------------|
+|----------------------------------------------------------------------------------------|
+|	You should see something like ”nothing to commit, working tree clean”		 |
+|	Now you should see your program in your git repository BackendDevelopmentLabb.	 |
+|----------------------------------------------------------------------------------------|
+|----------------------------------------------------------------------------------------|					
